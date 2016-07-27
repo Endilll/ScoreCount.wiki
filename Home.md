@@ -1,5 +1,5 @@
 
-Здесь представлены все теги, определенные форматом <span title="Или просто «ASS»">Advanced SubStation Alpha v4.00+</span>.
+Здесь представлены все теги, определенные форматом <span style="border-bottom: 1px dashed red;" title="Или просто «ASS»">Advanced SubStation Alpha v4.00+</span>.
 
 #Специальные символы
 Следующие теги не следует заключать в фигурные скобки `{}`.
