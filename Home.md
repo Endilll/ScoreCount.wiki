@@ -1,5 +1,10 @@
+<style type="text/css">
+.tooltip-default {
+border-bottom: 1px dashed red;
+}
+</style>
 #Теги ASS
-Здесь представлены все теги, поддерживаемые форматом <span style="border-bottom: 1px dashed red" title="ASS">Advanced SubStation Alpha</span>.
+Здесь представлены все теги, поддерживаемые форматом <span class="tooltip-default" title="ASS">Advanced SubStation Alpha</span>.
 
 ##Специальные символы
 Следующие теги не следует заключать в фигурные скобки "{}".
